@@ -1,4 +1,4 @@
-![](images/vim.logo.png)
+<img src="images/vim.logo.png" alt="" height="100" /> 
 
 ## A Vim framework 
 
