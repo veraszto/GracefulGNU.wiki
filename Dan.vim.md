@@ -1,4 +1,4 @@
-<img src="images/vim.logo.png" alt="" height="100" /> 
+<img src="images/vim.logo.png" alt="" height="200" style="display:block; margin:auto;" /> 
 
 ## A Vim framework 
 
