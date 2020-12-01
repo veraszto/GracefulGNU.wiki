@@ -11,9 +11,10 @@ a proposed way of using Vim, with the intent to make Vim usage better and faster
 #### Basic overview
 
 
-Each project is encouraged to opened in a different Tab\*1 and each type of files(files=Buffers), for instance, 
+Each project is encouraged to be opened in a different Tab\*1,
+and each type of files(files=Buffers), for instance, 
 java buffers, should be opened in the same window(Viewport/window), 
-when having more than one, which is almost always the case, then they are arranged horizontally, 
+when having more than one files' types, which is almost always the case, then they are arranged horizontally, 
 files of the same type are suggested to be at the same viewport
 
 Custom menus are used to access buffers, recently opened buffers, and marks.
