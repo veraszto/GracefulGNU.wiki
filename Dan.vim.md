@@ -43,4 +43,4 @@ At your home you may already have a .vim folder, if not link it to the vim folde
 
 
 
-* 1) Whenever tabs are referred to, they never mean terminal-emulator tabs, VimTabs instead.
+* 1. Whenever tabs are referred to, they never mean terminal-emulator tabs, VimTabs instead.
