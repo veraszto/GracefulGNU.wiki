@@ -1,8 +1,8 @@
 <img src="images/vim.logo.png" alt="" height="200" /> 
 
-## A Vim framework 
+# DanVim is a Vim framework,
 
-DanVim is a vim script with the intent to make vim usage better and faster.
+a proposed way of using Vim, with the intent to make Vim usage better and faster.
 
 ### This document is on ongoing building, it is under construction
 
@@ -10,17 +10,31 @@ DanVim is a vim script with the intent to make vim usage better and faster.
 
 #### Basic overview
 
-Each project should be opened in a different Tab(VimTab, not terminal-emulators tabs) and each type of files(VimBuffers), like for instance, java buffers, should be opened in the same window(VimViewport), when having more than one then they are arranged horizontally.
+
+Each project should be opened in a different Tab\*1 and each type of files(Buffers), like for instance, 
+java buffers, should be opened in the same window(Viewport), 
+when having more than one then they are arranged horizontally.
 
 Custom menus are used to access buffers, recently opened buffers, and marks.
 
-At DanVim, there is this concept of workspaces which are special kind of files that should be used as a source of openning buffers and once opened easily returned to.
+Popup overlays are put to the top right corner, saving keypresses to navigate to recent jumps.
 
-It is aimed to GNU/Linux and to terminal Vims only and is being written with TERM=xterm-256color
+Many options are set, and custom shortcuts are used extensively.
 
-#### DanVim Structure
+At DanVim, there is this concept of workspaces which are special kind of files 
+used as a source for openning buffers and once opened easily returned to.
 
-At your home you may already have a .vim folder, if not create it.
+Status line and tab line have been customized
+
+<SID> has been used at all functions to address a possible lack of encapsulation.
+
+An automatic and rapid mark system has been put as a new layer over the current Vim's marks mechanism.
+
+It is aimed to a GNU/Linux system, to terminal Vims only with TERM=xterm-256color
+
+#### DanVim Architecture
+
+At your home you may already have a .vim folder, if not link it to the vim folder, otherwise merge it with yours.
 
 ...
 

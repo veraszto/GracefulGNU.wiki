@@ -1,1 +1,3 @@
-This is a sidebar
+
+
+\*1) Whenever tabs are referred to, they never mean terminal-emulator tabs, VimTabs instead.
