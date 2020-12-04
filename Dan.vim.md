@@ -8,13 +8,16 @@ a proposed way of using Vim, with the intent to make Vim usage better and faster
 
 ### Introduction
 
+It is expected a basic Vim experience, this can be achieved typing :help just after entering Vim.
+
 #### Basic overview
 
 
 Each project is encouraged to be opened in a different Tab\*1,
 and each type of files(files=Buffers), for instance, 
-java buffers, should be opened in the same window(Viewport/window), 
-when having more than one files' types, which is almost always the case, then they are arranged horizontally, 
+java buffers, should be opened in the same window(Viewport), 
+when having more than one files' types, which is almost always the case, 
+then they are expected to be arranged horizontally, 
 files of the same type are suggested to be at the same viewport
 
 Custom menus are used to access buffers, recently opened buffers, and marks.
@@ -32,11 +35,31 @@ Status line and tab line have been customized.
 
 An automatic and rapid mark system has been put as a new layer over the current Vim's marks mechanism.
 
-It is aimed to a GNU/Linux system, to terminal Vims only with TERM=xterm-256color
+There is an automated way of openning a stack of selected files, a project, all at once neatly.
+
+It is aimed to a GNU/Linux system, to terminal Vims only, gnome-terminal, with **TERM=xterm-256color**
+
+Also tested with these terminal emulators: Tilda, Guake and Terminator.
+
+The term as xterm-256color is essencial, unless your inputing/replacing byte mapping yourself.
+
+Tmux and Screen multiplexers may set TERM to screen. Be aware.
 
 #### DanVim Architecture
 
-At your home you may already have a .vim folder, if not link it to the vim folder, otherwise merge it with yours.
+At your home you may already have a .vim folder, if not,
+
+~/ln -s GracefulGNU/vim .vim
+
+otherwise merge it with yours.
+
+type
+
+tree GracefulGNU/vim
+
+to see how DanVim is arranged.
+
+Learn more at :help initialization
 
 ...
 
